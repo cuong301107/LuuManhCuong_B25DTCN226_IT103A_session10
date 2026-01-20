@@ -1,0 +1,71 @@
+main {
+  /* ----- kích hoạt layout ---- */
+  display: flex;
+
+  /* flex-direction: hướng điều chỉnh- điều chỉnh trục chính, phụ 
+                    ( điều chỉnh ngang dọc ngược xuôi )  
+    flex-direction: row; → sắp xếp ngang từ trái sang phải
+    flex-direction: row-reverse; → sắp xếp ngang từ phải sang trái
+    flex-direction: column; → sắp xếp dọc từ trên xuống dưới
+    flex-direction: column-reverse; → sắp xếp dọc từ dưới lên trên
+    */
+  flex-direction: column-reverse;
+
+  /* justify-content:  kiểu điều chỉnh ( trục chính ) 
+  flex-start: ở đầu trục  ( mặc định )
+  center : ở giữa
+  flex-end : cuối trục
+  --------- ( có space: ) Các phần tử con được phân bố đều --------- 
+  space-around : độ dài mép ngoài bằng 50% khoảng cách giữa các con  
+  space-between: độ dài mép ngoài = 0 
+  space-evenly : độ dài mép ngoài bằng nhau 
+  */
+
+  justify-content: center;
+
+  /* align-items: kiểu căn chỉnh ( trục phụ ) */
+
+  align-items: center;
+
+  flex-wrap: wrap;
+  /* align-content: 
+  chỉ dùng được khi có flex-wrap: wrap; 
+  */
+  /* gap ( tạo khoảng cách giống margin) nhưng  */
+
+  /* flex-grow:; */
+  /* tỉ lệ mở rộng khi có không gian thừa */
+
+  /* order:; */
+  /* thay đổi thử tự hiển thị, số viết sau lớn đè số nhỏ hơn */
+
+  /* đường viền: 2 pixel , viền liền ( đen) */
+  border: 2px solid black;
+}
+.box {
+  /* chiều dài */
+  /* width: 100px; */
+  /* chiều rộng   */
+  /* height: 100px; */
+  /* màu chữ  */
+  color: white;
+}
+
+/* gọi class: 
+.(tên class) {
+  viết code css vào ...
+}
+gọi id : 
+#(id ) {
+  ....
+}
+gọi tất cả thẻ 
+* {
+  ....
+}
+gọi tất cả thẻ chúng thuộc tính 
+vd :
+gọi tất cả thẻ p 
+p {
+  ...
+} */
